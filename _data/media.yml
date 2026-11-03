@@ -11,6 +11,11 @@ categories:
   - name: "Autonomous Racing"
     id: racing
     items:
+      - date: 2026-10-22
+        label: "Oct 2026"
+        title: "Students fuel latest Luddy autonomous racing team achievement"
+        outlet: "News at IU — Luddy School"
+        url: "https://news.iu.edu/luddy/live/news/54236-students-fuel-latest-luddy-autonomous-racing-team"
       - date: 2026-06-01
         label: "2026"          # verify date
         title: "IU Autonomous Racing — reel"
