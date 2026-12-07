@@ -4,7 +4,7 @@ collection: publications
 category: preprints
 permalink: /publication/2025-minimalistic-racing-stack
 excerpt: 'A minimalistic, safety-critical C++/ROS2 autonomy stack for single-car time-trial racing, reaching 206 km/h after only 11 hours of on-track practice.'
-date: 2024-11-01
+date: 2025-09-23
 venue: 'arXiv preprint arXiv:2509.19636'
 authors: 'M. Ali, H. Jardali, Y. Yu, D. Pushp, L. Liu'
 paperurl: 'https://arxiv.org/abs/2509.19636'

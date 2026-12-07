@@ -11,3 +11,11 @@ node_modules/
 # raw photo drops / source images (processed versions live in images/)
 drive-download-*/
 HASSAN_p.png
+
+# CV LaTeX source is kept privately in ~/Documents/personal/cv; only the PDF is published
+*.tex
+*.aux
+*.log
+*.fdb_latexmk
+*.fls
+*.synctex.gz

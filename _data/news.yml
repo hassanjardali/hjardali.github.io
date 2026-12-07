@@ -16,6 +16,10 @@
   label: "Jan 2026"
   type: paper
   text: "**LPV-MPC for Lateral Control in Full-Scale Autonomous Racing** accepted to **ICRA 2026**."
+- date: 2025-09-23
+  label: "Sep 2025"
+  type: paper
+  text: "Preprint: **Minimalistic Autonomous Stack for High-Speed Time-Trial Racing**."
 - date: 2025-07-24
   label: "Jul 2025"
   type: racing
@@ -28,10 +32,6 @@
   label: "Jan 2025"
   type: racing
   text: "IAC time-trial at the **Las Vegas Motor Speedway** — top speed **163 mph**."
-- date: 2024-11-01
-  label: "Nov 2024"
-  type: paper
-  text: "Preprint: **Minimalistic Autonomous Stack for High-Speed Time-Trial Racing**."
 - date: 2024-09-01
   label: "Sep 2024"
   type: racing

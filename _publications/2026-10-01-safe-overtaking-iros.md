@@ -7,7 +7,6 @@ excerpt: 'A hierarchical framework combining optimization and learning-based con
 date: 2026-09-01
 venue: 'IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)'
 authors: 'H. Jardali, K. Yin, L. Liu'
-status: 'Accepted — to appear'
 paperurl: 'https://arxiv.org/abs/2607.13348'
 gif: '/images/gif/iros-overtaking.mp4'
 citation: '<b>Jardali, H.</b>, Yin, K., &amp; Liu, L. (2026). &quot;Safe Overtaking for Autonomous Racing Using Hierarchical Optimization and Learning-Based Control.&quot; <i>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</i>.'

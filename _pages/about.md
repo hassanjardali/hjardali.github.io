@@ -12,14 +12,20 @@ redirect_from:
 <div class="home-intro" markdown="1">
 I'm a **robotics PhD student at Indiana University** in Bloomington, in the
 [Vehicle Autonomy & Intelligence Lab](https://vail-robotics.net), advised by
-**Professor Lantao Liu**. My focus is **planning and control** for autonomous
-systems.
+**Professor Lantao Liu**. I'm also the **current lead of the IU-Luddy
+Autonomous Racing team** in the Indy Autonomous Challenge.
 
-My research began in **field robotics** — terrain traversability analysis and
-autonomous navigation over uneven, unstructured terrain. It now centers on
-**planning and control for autonomous racing**, pushing full-scale race cars to
-the limits of speed and control. I'm the **current lead of the IU-Luddy
-Autonomous Racing team**, which competes in the Indy Autonomous Challenge.
+Most robots operate well inside what their hardware can physically do. My
+research asks how to close that gap: **how a robot can learn where its true
+physical limits are, and then plan and control right up to them without
+crossing them.**
+
+My work combines **data-driven identification of a robot's actual performance
+limits** with **optimization-based planning and control** that can safely use
+all of them. I also work on **off-road autonomy**: terrain traversability and
+navigation over uneven, unstructured terrain.
+
+I'm looking for **opportunities starting in late 2027** ([CV](/files/Hassan_Jardali_CV.pdf)).
 
 Reach me at [hjardali@iu.edu](mailto:hjardali@iu.edu), or find me on
 [Google Scholar](https://scholar.google.com/citations?user=SPkVT4IAAAAJ&hl=en),
